@@ -26,7 +26,7 @@ public class RAWGApiClient {
     public static final String GAMES = "games/";
     public static final String REQUEST_ALREADY_IN_CACHE_RETURNING_VALUE = "request already in cache, returning value";
     public static final String REQUEST_NOT_IN_CACHE_CALLING_API = "request not in cache, calling API";
-    private static final String API_KEY = "e2ddd48d917c48e9938b54095923c9ba";
+    private static final String API_KEY = ApiKeys.get("RAWG_API_KEY");
     private static final String BASE_URL = "https://api.rawg.io/api/";
 
     static HttpClient client = HttpClient.newHttpClient();
