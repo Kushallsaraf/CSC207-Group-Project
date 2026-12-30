@@ -135,3 +135,13 @@ them.
 
  
 
+## API keys
+
+The app reads its API credentials from environment variables. Set these before running it:
+
+| Variable | Service |
+|---|---|
+| IGDB_CLIENT_ID | IGDB (Twitch developer app) |
+| IGDB_ACCESS_TOKEN | IGDB (Twitch developer app) |
+| RAWG_API_KEY | RAWG |
+| NEWS_API_KEY | NewsAPI |
