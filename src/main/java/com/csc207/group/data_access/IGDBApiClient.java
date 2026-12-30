@@ -12,8 +12,8 @@ import java.util.stream.Collectors;
 public class IGDBApiClient {
     private IGDBFirebaseAPICache cache;
 
-    private static final String CLIENT_ID = "8iht4bl3vlgdgy2j6jtp9l63ky4ee1";
-    private static final String ACCESS_TOKEN = "r7scsy47par3y00mi8wha41bayl6fm";
+    private static final String CLIENT_ID = ApiKeys.get("IGDB_CLIENT_ID");
+    private static final String ACCESS_TOKEN = ApiKeys.get("IGDB_ACCESS_TOKEN");
     private static final String BASE_URL = "https://api.igdb.com/v4/";
 
     public IGDBApiClient(IGDBFirebaseAPICache cache) {
